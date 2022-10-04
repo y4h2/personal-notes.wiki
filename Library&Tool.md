@@ -13,6 +13,12 @@ Kubernetes Tool
 Document Related:
 
 
+Command Line Tool:
+- https://explainshell.com/ : shell 命令解析
+- jq: 解析json. [jq cookbook](https://github.com/stedolan/jq/wiki/Cookbook#filter-objects-based-on-the-contents-of-a-key).
+- yq: 解析yaml
+- xargs: 常用的命令行分割工具。 
+
 
 测试工具
 - microcks: 根据文档生成mock server， 可以部署在kubernetes上

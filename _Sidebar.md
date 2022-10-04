@@ -1,3 +1,3 @@
-- [[Library&Tool]]
+- [[Library and Tool]]
   - [[xargs]]
 - [[学习资源汇总]]

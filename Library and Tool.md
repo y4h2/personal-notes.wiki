@@ -2,7 +2,9 @@
 
 Go Package
 - [sqlc](https://github.com/kyleconroy/sqlc) : 根据SQL直接生成go代码
--  swag : 通过go的注释生成swag. 注意的点，对于嵌套过深的struct不要直接暴露，比如kubernetes的metadata
+- swag : 通过go的注释生成swag. 注意的点，对于嵌套过深的struct不要直接暴露，比如kubernetes的metadata
+- [spf13/cast](https://github.com/spf13/cast): 类型转换
+
 
 
 Kubernetes Tool

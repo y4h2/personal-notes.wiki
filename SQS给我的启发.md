@@ -1,0 +1,1 @@
+SQS和lambda的组合，完美的解决了scaling的问题

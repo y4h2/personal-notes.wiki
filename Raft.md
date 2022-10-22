@@ -11,7 +11,7 @@ raft是一个分布式consensus协议。这里介绍了raft的实现原理，还
 * https://github.com/y4h2/raftdb
 * https://github.com/KunTjz/stcache
 
-## 1 重点
+## 重点
 
 * 复制状态机 replicated state machine
 

@@ -174,7 +174,7 @@ FSM是一个接口, 需要用户自己实现这些方法
 
 # Reference
 
-[raft论文原文](https://raft.github.io/raft.pdf)
-[raft原理详解](https://zhuanlan.zhihu.com/p/91288179)
-[raft应用教程 ](https://zhuanlan.zhihu.com/p/58048906)
-[教程用涉及到的raft实例](https://github.com/KunTjz/stcache)
+- [raft论文原文](https://raft.github.io/raft.pdf)
+- [raft原理详解](https://zhuanlan.zhihu.com/p/91288179)
+- [raft应用教程 ](https://zhuanlan.zhihu.com/p/58048906)
+- [教程用涉及到的raft实例](https://github.com/KunTjz/stcache)

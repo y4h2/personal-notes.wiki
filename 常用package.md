@@ -27,7 +27,9 @@
 * goreplay: [https://github.com/buger/goreplay/wiki/Capturing-and-replaying-traffic](https://github.com/buger/goreplay/wiki/Capturing-and-replaying-traffic)
   capture and replay traffic
 
-* `github.com/imroc/req`  http client
+* req: `github.com/imroc/req`  http client
+
+* httpexpect: https://github.com/gavv/httpexpect  test http request
 
 * yaml的坑
 

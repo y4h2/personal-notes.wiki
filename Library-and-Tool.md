@@ -1,10 +1,39 @@
 
 
 Go Package
-- [sqlc](https://github.com/kyleconroy/sqlc) : 根据SQL直接生成go代码
-- swag : 通过go的注释生成swag. 注意的点，对于嵌套过深的struct不要直接暴露，比如kubernetes的metadata
-- [spf13/cast](https://github.com/spf13/cast): 类型转换
+* [sqlc](https://github.com/kyleconroy/sqlc) : 根据SQL直接生成go代码
+* swag : 通过go的注释生成swag. 注意的点，对于嵌套过深的struct不要直接暴露，比如kubernetes的metadata
+* [samber/lo](https://github.com/samber/lo): similar lodash, base on generic
+* [spf13/cast](https://github.com/spf13/cast): 类型转换
+* [tidwall/gjson](https://github.com/tidwall/gjson): 用jsonpath获取值
+* Viper: 配置工具
+* Cobra: 命令行工具
+* [bxcodec/faker](https://github.com/bxcodec/faker): generate mock data with struct tag
 
+* Validaor: [https://github.com/go-playground/validator](https://github.com/go-playground/validator)
+
+  custom message
+
+  [https://medium.com/@apzuk3/input-validation-in-golang-bc24cdec1835](https://medium.com/@apzuk3/input-validation-in-golang-bc24cdec1835)
+
+* sqlx: [https://github.com/jmoiron/sqlx](https://github.com/jmoiron/sqlx)
+* alice: [https://github.com/justinas/alice](https://github.com/justinas/alice)
+  middleware chaining
+* [https://github.com/getkin/kin-openapi](https://github.com/getkin/kin-openapi)
+  基于openapi v3验证json schema
+* goreplay: [https://github.com/buger/goreplay/wiki/Capturing-and-replaying-traffic](https://github.com/buger/goreplay/wiki/Capturing-and-replaying-traffic)
+  capture and replay traffic
+
+* req: `github.com/imroc/req`  http client
+
+* httpexpect: https://github.com/gavv/httpexpect  test http request
+
+* yaml的坑
+
+`"gopkg.in/yaml.v2"` 和`"sigs.k8s.io/yaml"`
+
+k8s yaml空值会返回null， yaml.v2会返回[]
+k8s yaml能识别json tag
 
 
 Kubernetes Tool

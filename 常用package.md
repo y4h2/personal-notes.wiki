@@ -26,11 +26,11 @@
   基于openapi v3验证json schema
 * goreplay: [https://github.com/buger/goreplay/wiki/Capturing-and-replaying-traffic](https://github.com/buger/goreplay/wiki/Capturing-and-replaying-traffic)
   capture and replay traffic
-
+* [caarlos0/env](github.com/caarlos0/env/v6): read env variable
 * req: `github.com/imroc/req`  http client
 
 * httpexpect: https://github.com/gavv/httpexpect  test http request
-
+* [go-linq](github.com/ahmetb/go-linq/v3): 仿c# linq
 * yaml的坑
 
 `"gopkg.in/yaml.v2"` 和`"sigs.k8s.io/yaml"`

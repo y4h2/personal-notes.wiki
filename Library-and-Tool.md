@@ -25,9 +25,9 @@ Go Package
   capture and replay traffic
 
 * req: `github.com/imroc/req`  http client
-
+* [caarlos0/env](github.com/caarlos0/env/v6): read env variable
 * httpexpect: https://github.com/gavv/httpexpect  test http request
-
+* [go-linq](github.com/ahmetb/go-linq/v3): 仿c# linq
 * yaml的坑
 
 `"gopkg.in/yaml.v2"` 和`"sigs.k8s.io/yaml"`

@@ -1,1 +1,0 @@
-kubectl的最大优势: 通过visitor模式, 自检测API
